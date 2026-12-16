@@ -1,0 +1,16 @@
+ relpages | reltuples | table_size 
+----------+-----------+------------
+    55298 |   5000018 | 432 MB
+(1 row)
+
+  attname   | correlation  
+------------+--------------
+ status     |     0.243897
+ created_at | 0.0023407498
+(2 rows)
+
+ matching_rows 
+---------------
+        598888
+(1 row)
+
